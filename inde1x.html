@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+
+<html lang="vi">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <title>CYBER LUXURY - SUPREME SHA-256 CRACKER VIP</title>
+
+    
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+    
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+
+
+
+    <style>
+
+        :root {
+
+            --gold-light: #ffea99;
+
+            --gold-mid: #e5b252;
+
+            --gold-dark: #b38222;
+
+            --bg-dark: #030305;
+
+            --glass-bg: rgba(8, 8, 12, 0.75);
+
+            --danger: #ff2a2a;
+
+            --success: #00ff73;
+
+            --cyan: #00f3ff;
+
+        }
+
+
+
+        * { box-sizing: border-box; margin: 0; padding: 0; user-select: none; }
+
+
+
+        body {
+
+            background-color: var(--bg-dark);
+
+            color: var(--gold-mid);
+
+            font-family: 'Share Tech Mono', monospace;
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            min-height: 100vh;
+
+            overflow: hidden; /* Chặn cuộn trang */
+
+        }
+
+
+
+        /* Lớp nền hạt không gian */
+
+        #particles-js {
+
+            position: absolute;
+
+            width: 100%; height: 100%;
+
+            z-index: 0;
+
+        }
+
+
+
+        /* Lớp nhiễu sóng CRT (Scanlines) */
+
+        .scanlines {
+
+            position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+
+            background: linear-gradient(to bottom, rgba(255,255,255,0), rgba(255,255,255,0) 50%, rgba(0,0,0,0.2) 50%, rgba(0,0,0,0.2));
+
+            background-size: 100% 4px;
+
+            pointer-events: none;
+
+            z-index: 10;
+
+            opacity: 0.4;
+
+        }
+
+
+
+        .premium-container {
+
+            width: 100%; max-width: 500px;
+
+            background: var(--glass-bg);
+
+            border: 1px solid rgba(229, 178, 82, 0.3);
+
+            border-radius: 12px;
+
+            padding: 25px;
+
+            box-shadow: 0 0 40px rgba(0,0,0,0.9), inset 0 0 30px rgba(229,178,82,0.05);
+
+            backdrop-filter: blur(15px);
+
+            position: relative;
+
+            z-index: 5;
+
+            transform: scale(0.98);
+
+            animation: bootUp 1.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+
+        }
+
+
+
+        @keyframes bootUp {
+
+            0% { opacity: 0; transform: scale(0.9) translateY(20px); filter: blur(10px); }
+
+            100% { opacity: 1; transform: scale(1) translateY(0); filter: blur(0); }
+
+        }
+
+
+
+        /* Header & Glitch Effect */
+
+        .header { text-align: center; border-bottom: 1px solid var(--gold-dark); padding-bottom: 15px; margin-bottom: 20px; }
+
+        
+
+        .glitch {
+
+            font-family: 'Orbitron', sans-serif;
+
+            font-weight: 900; font-size: 22px;
+
+            color: #fff; text-shadow: 0 0 15px var(--gold-mid);
+
+            position: relative; display: inline-block;
+
+            letter-spacing: 2px;
+
+        }
+
+
+
+        .cert-badge {
+
+            font-size: 10px; color: var(--cyan); margin-top: 8px; letter-spacing: 2px;
+
+            animation: pulseText 2s infinite alternate;
+
+        }
+
+
+
+        @keyframes pulseText { from { opacity: 0.6; text-shadow: 0 0 5px var(--cyan); } to { opacity: 1; text-shadow: 0 0 15px var(--cyan); } }
+
+
+
+        /* Grid Cơ Giáp */
+
+        .module-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 20px; }
+
+        .module-grid .full-width { grid-column: span 2; }
+
+
+
+        .module-btn {
+
+            background: rgba(0, 0, 0, 0.6);
+
+            border: 1px solid #333;
+
+            color: #777; padding: 12px;
+
+            font-family: 'Orbitron', sans-serif; font-size: 11px; font-weight: 700;
+
+            cursor: pointer; border-radius: 4px;
+
+            text-align: left; position: relative; overflow: hidden;
+
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+        }
+
+
+
+        .module-btn::before {
+
+            content: ''; position: absolute; left: 0; top: 0; height: 100%; width: 2px;
+
+            background: #444; transition: 0.3s;
+
+        }
+
+
+
+        .module-btn:hover { border-color: var(--gold-dark); color: #fff; background: rgba(229, 178, 82, 0.05); }
+
+        .module-btn.active {
+
+            background: linear-gradient(90deg, rgba(229,178,82,0.15) 0%, transparent 100%);
+
+            border-color: var(--gold-mid); color: var(--gold-light);
+
+            box-shadow: 0 0 15px rgba(229,178,82,0.1);
+
+        }
+
+        .module-btn.active::before { background: var(--gold-light); box-shadow: 0 0 15px var(--gold-light); width: 4px; }
+
+        
+
+        .module-type { font-family: 'Share Tech Mono', monospace; font-size: 9px; color: #555; margin-top: 5px; }
+
+        .module-btn.active .module-type { color: var(--gold-mid); }
+
+
+
+        /* Màn hình Terminal giả lập */
+
+        .terminal-screen {
+
+            background: #020202; border: 1px solid #222; border-radius: 6px;
+
+            padding: 15px; margin-bottom: 20px; position: relative;
+
+            height: 180px; display: flex; flex-direction: column;
+
+            box-shadow: inset 0 0 20px rgba(0,0,0,1);
+
+        }
+
+
+
+        .terminal-header { font-size: 10px; color: #666; display: flex; justify-content: space-between; border-bottom: 1px solid #222; padding-bottom: 5px; margin-bottom: 10px;}
+
+        
+
+        /* Box chứa log và radar */
+
+        .console-area { display: flex; flex-grow: 1; gap: 10px; overflow: hidden; }
+
+        
+
+        /* Radar xoay */
+
+        .radar-box { width: 50px; display: flex; justify-content: center; align-items: center; }
+
+        .radar {
+
+            width: 40px; height: 40px; border: 2px dashed #444; border-radius: 50%;
+
+            position: relative; transition: 0.3s;
+
+        }
+
+        .radar.scanning {
+
+            border-color: var(--gold-mid);
+
+            animation: spin 2s linear infinite;
+
+            box-shadow: 0 0 15px rgba(229,178,82,0.3);
+
+        }
+
+        @keyframes spin { 100% { transform: rotate(360deg); } }
+
+
+
+        /* Khu vực hiển thị log hệ thống */
+
+        .log-box {
+
+            flex-grow: 1; font-size: 10px; color: #444; display: flex; flex-direction: column;
+
+            justify-content: flex-end; overflow: hidden; line-height: 1.5; text-shadow: 0 0 2px rgba(0,255,115,0);
+
+        }
+
+        .log-line { margin: 2px 0; opacity: 0.8; }
+
+        .log-success { color: var(--success); }
+
+        .log-warning { color: var(--gold-mid); }
+
+        .log-danger { color: var(--danger); }
+
+
+
+        .main-result {
+
+            font-family: 'Orbitron', sans-serif; font-size: 26px; font-weight: 900;
+
+            text-align: center; color: #fff; text-shadow: 0 0 15px var(--gold-mid);
+
+            letter-spacing: 2px; height: 35px; margin-top: 10px;
+
+        }
+
+
+
+        /* Nút Kích Hoạt */
+
+        .btn-crack {
+
+            width: 100%; padding: 18px;
+
+            background: linear-gradient(45deg, #111, #222);
+
+            border: 1px solid var(--gold-dark); color: var(--gold-mid);
+
+            font-family: 'Orbitron', sans-serif; font-weight: 900; font-size: 16px;
+
+            letter-spacing: 3px; cursor: pointer; border-radius: 4px;
+
+            text-transform: uppercase; position: relative; overflow: hidden;
+
+            transition: 0.4s; z-index: 1;
+
+        }
+
+
+
+        .btn-crack::before {
+
+            content: ''; position: absolute; top: 0; left: -100%; width: 100%; height: 100%;
+
+            background: linear-gradient(90deg, transparent, rgba(229,178,82,0.4), transparent);
+
+            transition: 0.5s; z-index: -1;
+
+        }
+
+
+
+        .btn-crack:hover { color: #fff; box-shadow: 0 0 20px rgba(229,178,82,0.4); border-color: var(--gold-light); }
+
+        .btn-crack:hover::before { left: 100%; }
+
+        .btn-crack:active { transform: scale(0.97); }
+
+        
+
+        .btn-crack.cracking {
+
+            background: var(--danger); color: #fff; border-color: #ff5555;
+
+            box-shadow: 0 0 30px rgba(255,42,42,0.5); pointer-events: none;
+
+            animation: pulseAlert 0.8s infinite alternate;
+
+        }
+
+        @keyframes pulseAlert { from { opacity: 0.8; } to { opacity: 1; box-shadow: 0 0 50px rgba(255,42,42,0.8); } }
+
+
+
+    </style>
+
+</head>
+
+<body>
+
+
+
+<div id="particles-js"></div>
+
+<div class="scanlines"></div>
+
+
+
+<div class="premium-container">
+
+    <div class="header">
+
+        <div class="glitch" data-text="SUPREME CRACKER V9.9">SUPREME CRACKER V9.9</div>
+
+        <div class="cert-badge">CERT: GO88VTV-87172-LXUWGO - SECURED</div>
+
+    </div>
+
+
+
+    <div class="module-grid">
+
+        <button class="module-btn active" onclick="setModule('THẦN DIỆU CÀN KHÔN', 'TX', this)">
+
+            THẦN DIỆU CÀN KHÔN
+
+            <div class="module-type">TARGET: TÀI / XỈU</div>
+
+        </button>
+
+        <button class="module-btn" onclick="setModule('HẮC KIM THẦN BẢO', 'TX', this)">
+
+            HẮC KIM THẦN BẢO
+
+            <div class="module-type">TARGET: TÀI / XỈU</div>
+
+        </button>
+
+        <button class="module-btn" onclick="setModule('CƠ GIÁP TRẤN MÔN', 'TX', this)">
+
+            CƠ GIÁP TRẤN MÔN
+
+            <div class="module-type">TARGET: TÀI / XỈU</div>
+
+        </button>
+
+        <button class="module-btn" onclick="setModule('KIM ĐĨA CHẤN BẢO', 'XD', this)">
+
+            KIM ĐĨA CHẤN BẢO
+
+            <div class="module-type">TARGET: XÓC ĐĨA</div>
+
+        </button>
+
+        <button class="module-btn" onclick="setModule('THÁI CỔ LỤC LINH', 'BC', this)">
+
+            THÁI CỔ LỤC LINH
+
+            <div class="module-type">TARGET: BẦU CUA</div>
+
+        </button>
+
+        <button class="module-btn" onclick="setModule('VƯƠNG GIẢ VÔ SONG', 'BAC', this)">
+
+            VƯƠNG GIẢ VÔ SONG
+
+            <div class="module-type">TARGET: BACCARAT</div>
+
+        </button>
+
+        <button class="module-btn full-width" onclick="setModule('LINH THUỶ BIẾN CÁCH', 'TXCL', this)">
+
+            LINH THUỶ BIẾN CÁCH (SUPREME CORE)
+
+            <div class="module-type">TARGET: TÀI XỈU + CHẴN LẺ</div>
+
+        </button>
+
+    </div>
+
+
+
+    <div class="terminal-screen">
+
+        <div class="terminal-header">
+
+            <span>SYS.OP: SHA-256 BYPASS</span>
+
+            <span id="status-text" style="color: var(--cyan);">AWAITING CMD</span>
+
+        </div>
+
+        
+
+        <div class="console-area">
+
+            <div class="radar-box">
+
+                <div class="radar" id="radar-ui"></div>
+
+            </div>
+
+            <div class="log-box" id="log-box">
+
+                <div class="log-line">>> System initialized.</div>
+
+                <div class="log-line">>> Select target module to proceed.</div>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="main-result" id="result-display">_ _ _</div>
+
+    </div>
+
+
+
+    <button class="btn-crack" id="crack-btn" onclick="startDecryption()">BẺ KHÓA HỆ THỐNG</button>
+
+
+
+</div>
+
+
+
+<script>
+
+    /* =========================================
+
+       HỆ THỐNG ÂM THANH GIẢ LẬP (WEB AUDIO API)
+
+       ========================================= */
+
+    const AudioContext = window.AudioContext || window.webkitAudioContext;
+
+    let audioCtx = null;
+
+
+
+    function initAudio() {
+
+        if (!audioCtx) audioCtx = new AudioContext();
+
+    }
+
+
+
+    // Hàm tạo âm thanh Sci-fi
+
+    function playSound(type) {
+
+        if (!audioCtx) return;
+
+        const osc = audioCtx.createOscillator();
+
+        const gainNode = audioCtx.createGain();
+
+        osc.connect(gainNode);
+
+        gainNode.connect(audioCtx.destination);
+
+
+
+        if (type === 'hover') {
+
+            osc.type = 'sine'; osc.frequency.setValueAtTime(800, audioCtx.currentTime);
+
+            gainNode.gain.setValueAtTime(0.05, audioCtx.currentTime);
+
+            osc.start(); osc.stop(audioCtx.currentTime + 0.05);
+
+        } else if (type === 'click') {
+
+            osc.type = 'square'; osc.frequency.setValueAtTime(1200, audioCtx.currentTime);
+
+            gainNode.gain.setValueAtTime(0.1, audioCtx.currentTime);
+
+            osc.start(); osc.stop(audioCtx.currentTime + 0.1);
+
+        } else if (type === 'hack') {
+
+            osc.type = 'sawtooth'; osc.frequency.setValueAtTime(150 + Math.random()*500, audioCtx.currentTime);
+
+            gainNode.gain.setValueAtTime(0.05, audioCtx.currentTime);
+
+            osc.start(); osc.stop(audioCtx.currentTime + 0.05);
+
+        } else if (type === 'success') {
+
+            osc.type = 'sine'; osc.frequency.setValueAtTime(600, audioCtx.currentTime);
+
+            osc.frequency.exponentialRampToValueAtTime(1200, audioCtx.currentTime + 0.5);
+
+            gainNode.gain.setValueAtTime(0.2, audioCtx.currentTime);
+
+            gainNode.gain.exponentialRampToValueAtTime(0.01, audioCtx.currentTime + 1);
+
+            osc.start(); osc.stop(audioCtx.currentTime + 1);
+
+        }
+
+    }
+
+
+
+    // Bắt sự kiện click toàn trang để kích hoạt AudioContext
+
+    document.body.addEventListener('click', initAudio, { once: true });
+
+
+
+    /* =========================================
+
+       LOGIC PHẦN MỀM CRACKER
+
+       ========================================= */
+
+    const gameData = {
+
+        'TX': ['TÀI', 'XỈU'],
+
+        'XD': ['CHẴN (SẤP ĐÔI)', 'LẺ (3 TRẮNG)', 'LẺ (3 ĐỎ)', 'CHẴN (4 TRẮNG)', 'CHẴN (4 ĐỎ)'],
+
+        'BC': ['BẦU', 'CUA', 'TÔM', 'CÁ', 'GÀ', 'NAI'],
+
+        'BAC': ['BANKER', 'PLAYER', 'TIE (HÒA)'],
+
+        'TXCL': ['TÀI - LẺ', 'TÀI - CHẴN', 'XỈU - LẺ', 'XỈU - CHẴN']
+
+    };
+
+
+
+    const hackLogs = [
+
+        "Establishing secure connection...",
+
+        "Bypassing AES-256 firewall...",
+
+        "Injecting packet payload...",
+
+        "Fetching RNG seed data...",
+
+        "Decrypting SHA-256 hash array...",
+
+        "Analyzing algorithm patterns...",
+
+        "Isolating winning string..."
+
+    ];
+
+
+
+    let currentModuleName = 'THẦN DIỆU CÀN KHÔN';
+
+    let currentModuleType = 'TX';
+
+    let isCracking = false;
+
+
+
+    // Hiệu ứng hover nút
+
+    document.querySelectorAll('.module-btn').forEach(btn => {
+
+        btn.addEventListener('mouseenter', () => playSound('hover'));
+
+    });
+
+
+
+    function setModule(name, type, el) {
+
+        if (isCracking) return;
+
+        playSound('click');
+
+        currentModuleName = name;
+
+        currentModuleType = type;
+
+        
+
+        document.querySelectorAll('.module-btn').forEach(b => b.classList.remove('active'));
+
+        el.classList.add('active');
+
+        
+
+        document.getElementById('result-display').innerText = '_ _ _';
+
+        addLog(`>> Target changed to: [${name}]`, 'log-warning');
+
+    }
+
+
+
+    function generateSHA256() {
+
+        const chars = 'abcdef0123456789';
+
+        let hash = '';
+
+        for (let i = 0; i < 64; i++) hash += chars.charAt(Math.floor(Math.random() * chars.length));
+
+        return hash;
+
+    }
+
+
+
+    function addLog(text, className = '') {
+
+        const logBox = document.getElementById('log-box');
+
+        const line = document.createElement('div');
+
+        line.className = `log-line ${className}`;
+
+        line.innerText = text;
+
+        logBox.appendChild(line);
+
+        if(logBox.childElementCount > 5) logBox.removeChild(logBox.firstChild); // Giữ tối đa 5 dòng log
+
+    }
+
+
+
+    function startDecryption() {
+
+        if (isCracking) return;
+
+        initAudio(); playSound('click');
+
+        isCracking = true;
+
+        
+
+        const btn = document.getElementById('crack-btn');
+
+        const radar = document.getElementById('radar-ui');
+
+        const statusText = document.getElementById('status-text');
+
+        const resultDisplay = document.getElementById('result-display');
+
+
+
+        btn.classList.add('cracking');
+
+        btn.innerText = "ĐANG XUYÊN THỦNG HỆ THỐNG...";
+
+        statusText.innerText = "HACKING IN PROGRESS";
+
+        statusText.style.color = "var(--danger)";
+
+        radar.classList.add('scanning');
+
+
+
+        let tickCount = 0;
+
+        let logIndex = 0;
+
+
+
+        // Vòng lặp chạy hiệu ứng Hack
+
+        let crackInterval = setInterval(() => {
+
+            tickCount++;
+
+            playSound('hack');
+
+            
+
+            // Text nhảy loạn xạ
+
+            resultDisplay.innerText = Math.random().toString(36).substring(2, 6).toUpperCase();
+
+            resultDisplay.style.color = "var(--danger)";
+
+
+
+            // Update log giả lập
+
+            if(tickCount % 10 === 0 && logIndex < hackLogs.length) {
+
+                addLog(`>> ${hackLogs[logIndex]}`);
+
+                logIndex++;
+
+            } else if (tickCount % 4 === 0) {
+
+                addLog(`HASH: ${generateSHA256().substring(0, 24)}...`, 'log-danger');
+
+            }
+
+
+
+            // Dừng sau khoảng 3 giây (60 ticks)
+
+            if (tickCount >= 60) {
+
+                clearInterval(crackInterval);
+
+                finishDecryption();
+
+            }
+
+        }, 50);
+
+    }
+
+
+
+    function finishDecryption() {
+
+        isCracking = false;
+
+        playSound('success');
+
+
+
+        const btn = document.getElementById('crack-btn');
+
+        const radar = document.getElementById('radar-ui');
+
+        const statusText = document.getElementById('status-text');
+
+        const resultDisplay = document.getElementById('result-display');
+
+
+
+        const targetArray = gameData[currentModuleType];
+
+        const finalResult = targetArray[Math.floor(Math.random() * targetArray.length)];
+
+        const finalHash = generateSHA256();
+
+        const confidenceRate = (Math.random() * (99.9 - 95.5) + 95.5).toFixed(1); // Tỷ lệ từ 95.5% - 99.9%
+
+
+
+        btn.classList.remove('cracking');
+
+        btn.innerText = "BẺ KHÓA HỆ THỐNG";
+
+        radar.classList.remove('scanning');
+
+        
+
+        statusText.innerText = "DECRYPT SUCCESS";
+
+        statusText.style.color = "var(--success)";
+
+        resultDisplay.innerText = finalResult;
+
+        resultDisplay.style.color = "var(--gold-light)";
+
+        
+
+        addLog(`>> PAYLOAD ACQUIRED: ${finalResult}`, 'log-success');
+
+
+
+        // Bảng kết quả VIP SweetAlert2
+
+        Swal.fire({
+
+            title: `<div style="font-family:'Orbitron',sans-serif; color:var(--gold-mid); font-weight:900; letter-spacing: 2px;">${currentModuleName}</div>`,
+
+            html: `
+
+                <div style="font-family:'Orbitron',sans-serif; font-size:32px; color:#fff; font-weight:900; margin: 20px 0; text-shadow: 0 0 20px var(--gold-mid); border: 1px solid var(--gold-dark); padding: 15px; border-radius: 8px; background: rgba(229,178,82,0.1);">${finalResult}</div>
+
+                <div style="font-family:'Share Tech Mono', monospace; font-size:12px; color:var(--cyan); margin-bottom: 10px;">
+
+                    ĐỘ TỰ TIN AI: <span style="color:#fff; font-size: 14px;">${confidenceRate}%</span>
+
+                </div>
+
+                <div style="font-family:'Share Tech Mono', monospace; font-size:9px; color:var(--success); border-top:1px dashed #333; padding-top:15px; word-break: break-all; opacity: 0.8;">
+
+                    [DECRYPTED HASH KEY MATCHED]<br>
+
+                    ${finalHash}
+
+                </div>
+
+            `,
+
+            background: 'var(--bg-dark)',
+
+            confirmButtonColor: 'var(--gold-dark)',
+
+            confirmButtonText: '<span style="font-family:\'Orbitron\',sans-serif; font-weight:700; letter-spacing: 2px;">HOÀN TẤT</span>',
+
+            backdrop: 'rgba(0,0,0,0.92)',
+
+            showClass: { popup: 'animate__animated animate__zoomIn' },
+
+            hideClass: { popup: 'animate__animated animate__zoomOut' }
+
+        });
+
+    }
+
+
+
+    /* =========================================
+
+       KHỞI TẠO NỀN HẠT (PARTICLES.JS)
+
+       ========================================= */
+
+    particlesJS("particles-js", {
+
+        "particles": {
+
+            "number": { "value": 60, "density": { "enable": true, "value_area": 800 } },
+
+            "color": { "value": "#e5b252" },
+
+            "shape": { "type": "circle" },
+
+            "opacity": { "value": 0.3, "random": false },
+
+            "size": { "value": 2, "random": true },
+
+            "line_linked": { "enable": true, "distance": 150, "color": "#e5b252", "opacity": 0.2, "width": 1 },
+
+            "move": { "enable": true, "speed": 1.5, "direction": "none", "random": false, "straight": false, "out_mode": "out", "bounce": false }
+
+        },
+
+        "interactivity": {
+
+            "detect_on": "canvas",
+
+            "events": { "onhover": { "enable": true, "mode": "grab" }, "onclick": { "enable": true, "mode": "push" }, "resize": true },
+
+            "modes": { "grab": { "distance": 140, "line_linked": { "opacity": 0.8 } }, "push": { "particles_nb": 4 } }
+
+        },
+
+        "retina_detect": true
+
+    });
+
+</script>
+
+</body>
+
+</html>
+
